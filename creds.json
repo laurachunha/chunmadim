@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "chunmadim-bot",
+  "private_key_id": "a747abf3e1aabb29e66e070038e287e2d1aec34c",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCfAmdPDLqJzd4T\ng5lWljvuxgtpAHAVq5EI+lrHJaZqpYmowteqw29/aQmxrnQlUibxJiytiIoV28A9\nNVrVmME4lVgD8cAorFBlK/Y9gr8wHwcLXhU2EmqdOMx55dvakiQllEyu/YHJwATO\nZqIeMUAdNrYrHJu9aHBM6vk8i4sv8aw5F9Bsf9cWZSbexytusN30ToQs0F5Wtx14\nHtsnLdZoXaa3jHhDVVgODcU4KVL6QminJXqulu55FJW4PwcqQHJaTHfoPgfXq3qa\nkXWX0wGU/jNLy3vMli3PnPVKZL/yBXTYnHV1qmIBJZ6S5gsV0glmVW1tY1NmbIkO\nWVM0zj4rAgMBAAECggEATGLANDZeKjMOevteHz1eny7eblu6fH6F1vVFxKNulY7e\nWYb4Sd1G48MW2BeBTihv8qqvDdIo26VMbVsDPtb6A2+i74okEKXunRuIWDZGGBzf\nqnNQ5z/jnZGakPh+LDrGSJM8X1gDEGNBK9IcETsBnMcarg05N71DLYA3qQE0JRxG\nxMJiDP6B86tUuxX+Q88K6R0uZCHBUrHgVsHP4CY5B91Qm2EnBAQ+k89nolG4CeYM\nCCOodykRhN6hRyv001JJGl38RxrBKv4q150IbUZw9KS9XnbyetjsRC2GXhZQvfd5\nXNM4DV+K7eUP2HAZTWU6YHA62JajPVYEQMGMQyjtaQKBgQDVWBWgo3EU8X4d9+TV\nmbj94NmlYWH4ooLrZZETEwaJvtnHS6W2MhKke6bnLGcT45jFaQdOan/zZ6fdK1As\nvTK8jPpffQh80ubl4NQ1KAn1cWhRjdxVyFWV8m368JVYsgd3Lj0h9BNZeRxRZjYW\n+JQdXpbWbunqePds0HOODt4VbwKBgQC+zTlDEebubRlAOW+hnBpjGonHsvJM+xub\nJihH1tNuV3NUZuLkeEqCyH//cZfc4YPqsxs/s5EJBaILlOIzadlQ97uzTe+aVxZR\noJLczv8kwIHWfpzTsj6ApeqQc3Nyb7rMdcxecCbG+xhnTgKYRkS61HzOARawMwLa\nA3u+t/ndBQKBgQC3RyXFS8PA1zmeKzEWYyouSDURw1g0DgBkk2uPNGAAg8l5Ub55\niAjF70hR/q5KwtKifPj+37Ut+NWXxjbpSFxG6OHKmJJrEY+02nHTfKMZjSSuMy2f\nMCx+VbcvxfC3MrIBK+LuwUzCJ64xK5q6HzC3DmSMsNoZSXRdsbIjzxfw1wKBgAd3\ntscGO1iXkoZt+Q2FM48vabcULOGQbmsrGiZ9pPbLm2rxP+4bOydVO5U+1+fAN86G\nxgk/OOz2eHolkJjcirHdkE4bPcZ3pBr7wuO7gkbo9ev0NqUec83LMJwIuLsA3nnE\nHoSPtSTSjQj2B6n4DhaV3HCfoEizJmhr/HrhbnkVAoGBALYOAJkWsfTgxB6J8nIP\nqZiK8PVYwvLZKYORR9DDutFU4vmIJxcWUgwPv1i5haEk9JJ1e6eg9W7wVoqFRNjG\nR4cp9A5p+53hw8gtuFktOi/0upACqkzWhd7e1MPBjfTfxeg229l61EjjwfloSKdo\n4a+5lt1xHii6KvJf/cj7FWdV\n-----END PRIVATE KEY-----\n",
+  "client_email": "chunmadim-bot-sa@chunmadim-bot.iam.gserviceaccount.com",
+  "client_id": "107938966995371190999",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/chunmadim-bot-sa%40chunmadim-bot.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
